@@ -1,0 +1,72 @@
+body {
+background: linear-gradient(to top, rgb(235, 185, 255), rgb(190, 200, 255));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 32px;
+}
+
+
+h1 {
+    font-size: 80px;
+    color: #000000;
+    margin-top: 0px;
+    margin-bottom: 70px;
+    margin-left: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+p {
+    font-size: 14px;
+    color: #000000;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-left: 15px;
+    margin-top: 50px;
+    font-size: 38px;
+    color: #000000;
+    color: #000000;
+    border: #000000 7px solid;
+    border-radius: 7px;
+    margin: 10px 80px;
+    background-color: #ffffff2b;
+}
+
+button{
+    position: fixed;
+    bottom: 40px;   /* distance du bas */
+    right: 40px;    /* distance de la droite */
+    
+    background: rgba(255, 255, 255, 0.192);
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    text-align: right;
+    border: #000000 2px solid;
+    padding: 8px 10px;
+
+}
+
+
+button:hover {
+     background: rgba(108, 108, 108, 0.473);
+     cursor: pointer;
+}
+li:hover{
+    background-color: #ffffff57;
+    cursor: pointer;
+}
